@@ -1,97 +1,40 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Confectionary - O Dicionário da Confeitaria
 
-# Getting Started
+---
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 📝 Descrição do projeto
 
-## Step 1: Start Metro
+Confectionary é uma aplicação mobile que simplifica a descoberta, organização e preparo de receitas culinárias. Com funcionalidades intuitivas como busca por nome ou ingredientes, salvamento de favoritos e integração com redes sociais, o app oferece uma experiência completa para cozinheiros de todos os níveis. Recursos avançados como listas de compras automáticas, modo de leitura para cozinha e recomendações personalizadas garantem que os usuários tenham tudo o que precisam para planejar e executar suas refeições com facilidade. O projeto tem como objetivo democratizar o acesso a conteúdo culinário de qualidade, incentivando a criatividade na cozinha e promovendo hábitos alimentares conscientes (mas deliciosos!).
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+---
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## 📋 Backlog / User Stories
 
-```sh
-# Using npm
-npm start
+| Prioridade | User Story | Sprint |
+| :--- | :--- | :--- |
+| Alta | Como novo usuário, quero me cadastrar com e-mail e senha para criar uma conta. | 1 |
+| Alta | Como usuário, quero fazer login com e-mail e senha para acessar minhas receitas. | 1 |
+| Alta | Como usuário, quero buscar receitas pelo nome do prato para encontrar pratos específicos rapidamente. | 1 |
+| Alta | Como usuário, quero buscar receitas por ingredientes para usar o que tenho em casa. | 1 |
+| Alta | Como usuário, quero navegar por categorias básicas para explorar opções. | 1 |
+| Alta | Como usuário, quero visualizar detalhes da receita, como ingredientes, modo de preparo, tempo, dificuldade, porções, etc. para preparar o prato. | 1 |
+| Alta | Como usuário, quero salvar receitas nos favoritos para acessá-las facilmente depois. | 1 |
+| Alta | Como usuário, quero acessar meu perfil básico para ver minhas receitas salvas e informações pessoais. | 1 |
+| Alta | Como usuário, quero fazer login com Google para acessar o app sem criar nova senha. | 2 |
+| Média | Como usuário, quero recuperar minha senha via e-mail para redefinir acesso esquecido. | 2 |
+| Média | Como usuário, quero ver receitas em destaque para descobrir tendências. | 2 |
+| Média | Como usuário, quero filtrar receitas por restrições alimentares para minhas necessidades. | 2 |
+| Média | Como usuário, quero avaliar e comentar receitas para compartilhar minha experiência. | 2 |
+| Média | Como usuário, quero enviar minhas próprias receitas com fotos e descrições para contribuir com a comunidade. | 2 |
+| Média | Como usuário, quero gerar listas de compras automáticas para organizar minhas compras. | 2 |
+| Média | Como usuário, quero receber notificações personalizadas para não perder conteúdo relevante. | 2 |
+| Média | Como usuário, quero compartilhar receitas no WhatsApp/Instagram para mostrar aos amigos. | 2 |
+| Média | Como usuário, quero acessar uma seção de receitas em vídeo para seguir passo a passo visualmente. | 2 |
+| Baixa | Como usuário, quero um modo de leitura otimizado para cozinhar sem distrações. | 3 |
+| Baixa | Como usuário, quero recomendações personalizadas baseadas no meu histórico para descobrir pratos similares. | 3 |
+| Baixa | Como usuário, quero usar comandos de voz via Google Assistant para navegar sem tocar no dispositivo. | 3 |
+| Baixa | Como usuário, quero criar menus semanais para organizar minhas refeições diárias. | 3 |
+| Baixa | Como usuário, quero acessar dicas culinárias e tutoriais para melhorar minhas habilidades. | 3 |
+| Baixa | Como usuário, quero ver estatísticas de uso para acompanhar meu progresso. | 3 |
 
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+---
